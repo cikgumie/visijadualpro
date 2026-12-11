@@ -8,8 +8,8 @@
  * VERSION ditukar oleh skrip build setiap kali index.html berubah.
  * BINAAN = versi yang dipapar dalam aplikasi; aplikasi membaca baris ini untuk mengesan versi baharu.
  */
-const VERSION = '500d3fbc906c';
-const BINAAN = '2026.12.11-cccb5f';
+const VERSION = 'b0647d6b1461';
+const BINAAN = '2026.12.11-f2321d';
 const CACHE_PAGE = 'vj-page-' + VERSION;
 const CACHE_LIB = 'vj-lib-v1';
 
@@ -17,7 +17,6 @@ const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-5
     'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 const LIBS = [
     'https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js',
-    'https://cdn.tailwindcss.com',
     'https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js',
     'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js',
     'https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js',   // eksport PNG luar talian

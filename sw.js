@@ -8,8 +8,8 @@
  * VERSION ditukar oleh skrip build setiap kali index.html berubah.
  * BINAAN = versi yang dipapar dalam aplikasi; aplikasi membaca baris ini untuk mengesan versi baharu.
  */
-const VERSION = '79fb2d87f32a';
-const BINAAN = '2026.12.11-9506e5';
+const VERSION = '500d3fbc906c';
+const BINAAN = '2026.12.11-cccb5f';
 const CACHE_PAGE = 'vj-page-' + VERSION;
 const CACHE_LIB = 'vj-lib-v1';
 
@@ -20,8 +20,9 @@ const LIBS = [
     'https://cdn.tailwindcss.com',
     'https://cdn.sheetjs.com/xlsx-0.20.1/package/dist/xlsx.full.min.js',
     'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js',
+    'https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.js',   // eksport PNG luar talian
 ];
-const LIB_HOSTS = ['unpkg.com', 'cdn.tailwindcss.com', 'cdn.sheetjs.com', 'cdnjs.cloudflare.com',
+const LIB_HOSTS = ['unpkg.com', 'cdn.tailwindcss.com', 'cdn.sheetjs.com', 'cdnjs.cloudflare.com', 'cdn.jsdelivr.net',
     'fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', e => {

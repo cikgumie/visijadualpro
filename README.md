@@ -111,6 +111,9 @@ Tab **Guru Ganti** menggunakan jadual yang telah disusun (tab Susun Jadual).
   dan hari yang padat. Semua waktu kosong diagih serentak. Pertimbangan ini ada had, jadi guru berjadual padat masih mendapat giliran, cuma kurang kerap.
 - Calon Auto mestilah tidak dikecualikan (*Guru untuk Auto*), hadir, tidak mengajar pada waktu itu, slot guru tidak diblok, belum ganti pada waktu yang sama
   dan belum mencapai had tugas ganti sehari (lalai 2).
+- **Cetak:** pilihan dan pratonton dahulu (`src/modul/cetak-relief.js`) — kumpul ikut masa / guru tidak hadir / guru ganti, warna guru ganti, potret atau landskap,
+  lajur yang dipaparkan, nama ringkas / penuh. Cuba muat satu halaman A4; jika tidak, kumpulan tidak dipecahkan antara halaman. Boleh disimpan sebagai PNG.
+  Sebab tidak hadir hanya dicetak jika ditanda.
 - **Beban Guru Ganti:** laporan minit & bilangan tugas setiap guru.
 - **Guru untuk Auto:** guru yang dikecualikan daripada Auto (masih boleh dipilih manual), had sehari dan minit bawa.
 - **Hantar emel:** selepas disahkan, setiap guru ganti menerima satu emel dengan semua waktunya. Pindaan atau pembatalan selepas itu

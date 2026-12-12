@@ -66,6 +66,7 @@ Semasa aplikasi Google berstatus *Testing*, hanya e-mel dalam senarai **Test use
 2. *OAuth consent screen*: jenis **External**, isi nama aplikasi & e-mel, tambah skop `.../auth/drive.file`.
    Semasa status *Testing*, tambah e-mel pengguna di **Test users** (atau *Publish app* untuk semua pengguna —
    skop `drive.file` tidak memerlukan semakan Google).
+   Untuk emel relief: hidupkan **Gmail API** dan tambah skop `.../auth/gmail.send` (skop sensitif: perlu semakan Google sebelum dibuka kepada umum).
 3. *Credentials → Create credentials → OAuth client ID* → **Web application** →
    *Authorized JavaScript origins*: `https://cikgumie.github.io` (dan `http://localhost:8765` untuk ujian).
 4. *(Pilihan, untuk Google Picker)* *Create credentials → API key*, hadkan kepada Picker API & laman di atas.
@@ -110,6 +111,9 @@ Tab **Guru Ganti** menggunakan jadual yang telah disusun (tab Susun Jadual).
   dan belum mencapai had tugas ganti sehari (lalai 2).
 - **Beban Guru Ganti:** laporan minit & bilangan tugas setiap guru.
 - **Guru untuk Auto:** guru yang dikecualikan daripada Auto (masih boleh dipilih manual), had sehari dan minit bawa.
+- **Hantar emel:** selepas disahkan, setiap guru ganti menerima satu emel dengan semua waktunya. Pindaan atau pembatalan selepas itu
+  dikesan dan hanya guru terlibat ditanda. Sebab guru tidak hadir tidak disebut. Dihantar melalui Gmail pengguna (skop `gmail.send` sahaja).
+- **Emel Guru:** alamat emel guru, disimpan dalam fail ZIP. Boleh ditampal dari Excel (nama, emel).
 - **Cuti & Laporan:** nama sekolah untuk cetakan, tarikh mula pengiraan, senarai cuti.
 
 ## Isi fail ZIP

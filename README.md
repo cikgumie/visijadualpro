@@ -106,10 +106,11 @@ Tab **Guru Ganti** menggunakan jadual yang telah disusun (tab Susun Jadual).
   bagi setiap waktu yang terjejas → tukar pilihan jika perlu → **Sahkan & Simpan**. Rekod boleh dibatalkan, dicetak atau dieksport ke Excel.
 - **Cadangan adil:** calon disusun mengikut jumlah minit ganti paling rendah (sejak *Mula pengiraan beban* + minit dibawa),
   kemudian tugas ganti paling lama. Hanya rekod yang **disahkan** dikira.
-- Calon mestilah layak, hadir, tidak mengajar pada waktu itu, slot guru tidak diblok, belum ganti pada waktu yang sama
+- Calon Auto mestilah tidak dikecualikan (*Guru untuk Auto*), hadir, tidak mengajar pada waktu itu, slot guru tidak diblok, belum ganti pada waktu yang sama
   dan belum mencapai had tugas ganti sehari (lalai 2).
 - **Beban Guru Ganti:** laporan minit & bilangan tugas setiap guru.
-- **Tetapan & Cuti:** nama sekolah untuk cetakan, tarikh mula pengiraan, kelayakan / had / minit bawa setiap guru, senarai cuti.
+- **Guru untuk Auto:** guru yang dikecualikan daripada Auto (masih boleh dipilih manual), had sehari dan minit bawa.
+- **Cuti & Laporan:** nama sekolah untuk cetakan, tarikh mula pengiraan, senarai cuti.
 
 ## Isi fail ZIP
 

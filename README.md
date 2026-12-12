@@ -102,7 +102,7 @@ Semasa aplikasi Google berstatus *Testing*, hanya e-mel dalam senarai **Test use
 
 Tab **Guru Ganti** menggunakan jadual yang telah disusun (tab Susun Jadual).
 
-- **Kalendar:** pilih tarikh → rekod guru tidak hadir (sepanjang hari atau julat waktu) → sistem mencadangkan guru ganti
+- **Harian:** pilih tarikh → rekod guru tidak hadir (sepanjang hari atau julat waktu) → sistem mencadangkan guru ganti
   bagi setiap waktu yang terjejas → tukar pilihan jika perlu → **Sahkan & Simpan**. Rekod boleh dibatalkan, dicetak atau dieksport ke Excel.
 - **Cadangan adil:** calon disusun mengikut jumlah minit ganti paling rendah (sejak *Mula pengiraan beban* + minit dibawa),
   kemudian tugas ganti paling lama. Hanya rekod yang **disahkan** dikira.

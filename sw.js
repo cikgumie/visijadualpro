@@ -8,8 +8,8 @@
  * VERSION ditukar oleh skrip build setiap kali index.html berubah.
  * BINAAN = versi yang dipapar dalam aplikasi; aplikasi membaca baris ini untuk mengesan versi baharu.
  */
-const VERSION = 'eabc58d2eaec';
-const BINAAN = '2026.12.18-28aa74';
+const VERSION = 'cf808e97e970';
+const BINAAN = '2026.12.22-317aa7';
 const CACHE_PAGE = 'vj-page-' + VERSION;
 const CACHE_LIB = 'vj-lib-v1';
 
